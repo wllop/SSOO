@@ -1,0 +1,17 @@
+F001;Manzana;340;Frutas
+V002;Lechuga;125;Verduras
+L003;Yogur;410;Lacteos
+F004;Platano;515;Frutas
+C005;Pollo;290;Carnes
+V006;Tomate;610;Verduras
+F007;Naranja;480;Frutas
+L008;Queso;175;Lacteos
+V009;Zanahoria;95;verduras
+C010;Ternera;220;Carnes
+F011;Fresa;730;Frutas
+V012;Pimiento;305;Verduras
+L013;Leche;890;Lacteos
+C014;Cerdo;260;Carnes
+F015;Kiwi;150;Frutas
+V016;Cebolla;410;verduras
+F017;Pera;265;Frutas

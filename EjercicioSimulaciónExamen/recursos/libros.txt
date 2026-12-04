@@ -1,0 +1,15 @@
+L01-El Quijote-1605-1250-Novela
+L02-Cien anos de soledad-1967-471-Novela
+L03-Dune-1965-617-Ciencia ficcion
+L04-Fundacion-1951-255-Ciencia ficcion
+L05-El nombre de la rosa-1980-536-Misterio
+L06-La sombra del viento-2001-565-Misterio
+L07-Neuromante-1984-271-Ciencia ficcion
+L08-Rayuela-1963-600-Novela
+L09-Los pilares de la Tierra-1989-1040-Historica
+L10-El problema de los tres cuerpos-2008-416-Ciencia ficcion
+L11-Patria-2016-648-Novela
+L12-1984-1949-326-Distopia
+L13-Un mundo feliz-1932-288-Distopia
+L14-La catedral del mar-2006-672-Historica
+L15-La insoportable levedad del ser-1984-320-Novela

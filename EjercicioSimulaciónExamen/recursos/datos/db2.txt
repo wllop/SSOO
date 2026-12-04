@@ -1,0 +1,14 @@
+registro 001 ok #a3Fxy7# fin
+registro 002 #a3Fxy# incompleto
+registro 003 valor #FFFab12# y otro #ZZ1ab3#
+registro 004 _x9Z1011Q_ correcto
+registro 005 _x9Z1021Q_ binario mal
+registro 006 _ab11010k_ mayuscula mal
+fecha alta: 03/12/2026 usuario ana
+fecha baja: 3/12/26 usuario luis
+fecha error: 45/13/2026 usuario eva
+contacto: ana.lopez@empresa.es
+contacto: luis_99@correo.com y mal@correo
+Linea que empieza por mayuscula y termina en 42
+linea en minuscula que termina en 7
+Otra Linea Sin Numero
